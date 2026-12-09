@@ -16,7 +16,7 @@
       "status": "Idle",
       "last_action": "Error: MISSING_API_KEY: Please set GOOGLE_API_KEY or GEMINI_API_KEY in your .env file.",
       "project": "Gaming News & Jobs",
-      "last_run": "2026-12-08T05:39:52.229Z"
+      "last_run": "2026-12-09T02:03:57.023Z"
     },
     "reviewer": {
       "status": "Idle",
